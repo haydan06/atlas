@@ -1,0 +1,307 @@
+body {
+    margin: 0 auto;
+    padding: 20px 40px;
+    max-width: 900px;
+    line-height: 1.6;
+    font-family: DM Sans, sans-serif;
+    background-color: #eef4fb;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: Fraunces, serif;
+}
+
+a {
+    text-decoration: none;
+}
+
+a:link {
+    color: blue;
+}
+
+a:visited {
+    color: purple;
+}
+
+a:link:hover {
+    background-color: #cfe0f3;
+}
+
+a:visited:hover {
+    background-color: #ddd2ec;
+}
+
+header nav a {
+    margin-left: 16px;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+input {
+    display: block;
+   margin-top: 10px;
+   padding-top: 4px;
+   width: 100%;
+   border: 1px solid #ccc;
+   border-radius: 20px;
+   box-sizing: border-box;
+}
+
+
+#country-search:placeholder-shown {
+    text-align: center;
+}
+
+.continent-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+}
+
+.continent-card {
+    position: relative;
+    display: block;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #a9c2e0;
+}
+
+.continent-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+.continent-card:hover img {
+    transform: scale(1.05);
+}
+
+.continent-card span {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 12px;
+    color: white;
+    background: linear-gradient(transparent, rgba(0, 0, 0, 0.7));
+    font-size: 1.2rem;
+}
+
+.country-list {
+   list-style: none; 
+   columns: 3;
+   padding: 0;
+}
+
+.country-list a, .country-list a:link, .country-list a:visited, .country-list a:hover, .country-list a:focus {
+    text-decoration: none;
+    color: #28282B;
+    cursor: pointer;
+    border-bottom: 1px solid black;
+}
+
+
+
+.country-list li {
+    margin-bottom: 8px;
+}
+
+
+
+.continent {
+    margin-bottom: 0;
+}
+
+hr {
+    border: none;
+    border-top: 1px solid #ccc;
+margin: 50px 0;
+}
+
+dt {
+    font-weight: bold;
+}
+
+dd {
+    margin: 0 0 12px;
+}
+
+#identity {
+    background-color: #dbe7f5;
+    border: 1px solid #a9c2e0;
+    border-radius: 12px;
+    padding: 20px;
+    max-width: 300px;
+}
+
+.requirement-buttons {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.country-top {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.country-photo {
+    position: relative;
+    min-height: 220px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.country-photo img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.requirement-buttons a {
+    padding: 30px;
+    border-radius: 10px;
+    color: blue;
+    font-weight: bold;
+}
+
+#warnings {
+    border-left: 5px solid rgb(220, 65, 65);
+    background-color: #fbeaea;
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+}
+
+#warnings li {
+    margin-bottom: 20px;
+}
+
+#work, #live {
+    margin-top: 60px;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.citizenship {
+    position: relative;
+}
+
+.citizenship summary {
+    list-style: none;
+    cursor: pointer;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    overflow: hidden;
+    border: 2px solid #a9c2e0;
+}
+
+.citizenship summary::-webkit-details-marker {
+    display: none;
+}
+
+
+.citizenship summary img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.citizenship-panel {
+    position: absolute;
+    right: 0;
+    top: 42px;
+    width: 240px;
+    padding: 10px;
+    background: white;
+    border: 1px solid #a9c2e0;
+    border-radius: 12px;
+    z-index: 10;
+}
+
+.citizenship-panel input {
+    margin-top: 0;
+    padding: 8px 12px;
+    box-sizing: border-box;
+}
+
+.citizenship-panel ul {
+    list-style: none;
+    margin: 10px 0 0;
+    padding: 0;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+.citizenship-panel li button {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    width: 100%;
+    padding: 6px 8px;
+    border: none;
+    background: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font: inherit;
+    text-align: left;
+}
+
+.citizenship-panel li button:hover {
+    background-color: #eef4fb;
+}
+
+.citizenship-panel li img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.coverage {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.8rem;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background-color: #dbe7f5;
+    vertical-align: middle;
+}
+
+.checked, .notice {
+    font-size: 0.9rem;
+    color: #5a6b80;
+}
+
+@media (max-width: 600px) {
+    .continent-grid {
+        grid-template-columns: 1fr;
+    }
+    .country-list {
+        columns: 1;
+    }
+    .country-top {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+

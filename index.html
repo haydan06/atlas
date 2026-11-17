@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Atlas</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<header>
+    <h1>Atlas</h1>
+    <div class="header-right">
+    <nav aria-label="Main"> 
+        <a href="index.html">Home</a>
+        <a href="countries.html">Countries</a>
+        <a href="about.html">About</a>
+    </nav>
+
+    <details class="citizenship">
+        <summary>
+            <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt="Your nationality: United States">
+        </summary>
+        <div class="citizenship-panel">
+            <input type="search" placeholder="Where are you from?" aria-label="Search a country">
+        <ul>
+            <li><button type="button"><img src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt=""><span>United States</span></button></li>
+            <li><button type="button"><img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" alt=""><span>United Kingdom</span></button></li>
+
+        </ul>
+        </div>
+    </details>
+    </div>
+</header>
+
+<main>
+    <section>
+       <h2>How do I move to another country?</h2>
+       <p>If you have ever asked that question without knowing where to find quick information, then Atlas is made for you. </p>
+       <p>We gathered information to help you understand the requirements for immigration to <i>any</i> country.</p>
+    </section>
+
+<section id="story">
+    <h2> My story</h2>
+    <p>In 2024, my family and I emigrated from France to Thailand. Over the course of three years spent in Asia, I quickly realized how complex immigration requirements can sometimes be to understand. Having heard lots of similar stories complaining about the difficulty immigration requirements represent, I decided to help people in my situation, by compiling data from every country, to make the administrative work a little bit easier.</p>
+    <p><b>Disclaimer!</b> This is an independent project with no affiliation to any countries or organizations. Please check everything against official sources available on every country's page.</p>
+</section>
+
+<section id="search">
+    <h2>Find a country: </h2>
+    <label for="country-search">Where do you want to go?</label>
+    <input type="search" id="country-search" placeholder="Search a country...">
+</section>
+
+<section id="continents">
+    <h2>Browse by continent</h2>
+    
+    <div class="continent-grid">
+        <a class="continent-card" href="countries.html#europe">
+        <img src="https://images.unsplash.com/photo-1486299267070-83823f5448dd?q=80&w=1471&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image of London, UK">
+        <span>Europe</span>
+        </a>
+   
+        <a class="continent-card" href="countries.html#asia">
+        <img src="https://images.unsplash.com/photo-1545569341-9eb8b30979d9?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image of Kyoto, Japan">
+        <span>Asia</span>
+        </a>
+   
+        <a class="continent-card" href="countries.html#africa">
+        <img src="https://images.unsplash.com/photo-1553913861-c0fddf2619ee?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image of Cairo, Egypt">
+        <span>Africa</span>
+        </a>
+   
+        <a class="continent-card" href="countries.html#north-america">
+        <img src="https://images.unsplash.com/photo-1496588152823-86ff7695e68f?q=80&w=1470&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image of New York, USA">
+        <span>North America</span>
+        </a>
+    
+        <a class="continent-card" href="countries.html#south-america">
+        <img src="https://images.unsplash.com/photo-1516306580123-e6e52b1b7b5f?q=80&w=1526&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image of Rio de Janeiro, Brazil">
+        <span>South America</span>
+        </a>
+   
+        <a class="continent-card" href="countries.html#oceania">
+        <img src="https://images.unsplash.com/photo-1624138784614-87fd1b6528f8?q=80&w=1333&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D" alt="image of Sydney, Australia">
+        <span>Oceania</span>
+        </a>
+    </div>
+
+</section>
+
+</main>
+</body>
+</html>
