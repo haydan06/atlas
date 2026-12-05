@@ -1,10 +1,26 @@
+:root {
+    --paper:#F4F6F3;
+    --ink:#1B2A41;
+    --sea: #1F5F8B;
+    --rule: #C9D1D3;
+    --warning: #B5342B;
+
+    --europe: #7A6FA8;
+    --asia: #C75B4A;
+    --africa: #C79A2E;
+    --north-america: #4E8F6A;
+    --south-america: #2F8F9D;
+    --oceania: #D9778B;
+}
+
+
 body {
     margin: 0 auto;
     padding: 20px 40px;
     max-width: 900px;
     line-height: 1.6;
     font-family: DM Sans, sans-serif;
-    background-color: #eef4fb;
+    background-color: var(--paper);
 }
 
 header {
@@ -22,19 +38,15 @@ a {
 }
 
 a:link {
-    color: blue;
+    color: var(--sea);
 }
 
 a:visited {
-    color: purple;
+    color: var(--sea);
 }
 
-a:link:hover {
+a:link:hover, a:visited:hover {
     background-color: #cfe0f3;
-}
-
-a:visited:hover {
-    background-color: #ddd2ec;
 }
 
 header nav a {
@@ -51,11 +63,13 @@ input {
    border: 1px solid #ccc;
    border-radius: 20px;
    box-sizing: border-box;
+   font: inherit;
 }
 
 
-#country-search:placeholder-shown {
+#country-search {
     text-align: center;
+    font-size: 1.1rem;
 }
 
 .continent-grid {
@@ -67,7 +81,7 @@ input {
 .continent-card {
     position: relative;
     display: block;
-    border-radius: 10px;
+    border-radius: 6px;
     overflow: hidden;
     border: 1px solid #a9c2e0;
 }
@@ -137,7 +151,7 @@ dd {
 #identity {
     background-color: #dbe7f5;
     border: 1px solid #a9c2e0;
-    border-radius: 12px;
+    border-radius: 6px;
     padding: 20px;
     max-width: 300px;
 }
@@ -158,7 +172,7 @@ dd {
 .country-photo {
     position: relative;
     min-height: 220px;
-    border-radius: 12px;
+    border-radius: 6px;
     overflow: hidden;
 }
 
@@ -173,7 +187,7 @@ dd {
 
 .requirement-buttons a {
     padding: 30px;
-    border-radius: 10px;
+    border-radius: 7px;
     color: blue;
     font-weight: bold;
 }
@@ -183,7 +197,7 @@ dd {
     background-color: #fbeaea;
     padding: 15px;
     margin-bottom: 15px;
-    border-radius: 12px;
+    border-radius: 7px;
 }
 
 #warnings li {
@@ -212,6 +226,7 @@ dd {
     border-radius: 50%;
     overflow: hidden;
     border: 2px solid #a9c2e0;
+    background-color: #dbe7f5;
 }
 
 .citizenship summary::-webkit-details-marker {
@@ -234,8 +249,9 @@ dd {
     padding: 10px;
     background: white;
     border: 1px solid #a9c2e0;
-    border-radius: 12px;
+    border-radius: 8px;
     z-index: 10;
+    text-align: center;
 }
 
 .citizenship-panel input {
@@ -289,6 +305,34 @@ dd {
 .checked, .notice {
     font-size: 0.9rem;
     color: #5a6b80;
+}
+
+.country-photo img.is-flag {
+    box-sizing: border-box;
+    object-fit: contain;
+    padding: 24px;
+    background-color: #dbe7f5;
+}
+
+.search-results {
+    list-style: none;
+    padding: 0;
+    margin: 10px 0 0;
+}
+
+.search-results a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    border-radius: 8px;
+}
+
+.search-results img {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    object-fit: cover;
 }
 
 @media (max-width: 600px) {

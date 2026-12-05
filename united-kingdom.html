@@ -3,7 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>United Kingdom - Atlas</title>
+  <title>United Kingdom</title>
+    <meta name="robots" content="noindex">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,14 +25,11 @@
 
     <details class="citizenship">
         <summary>
-            <img src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt="Your nationality: United States">
+            <img alt="">
         </summary>
         <div class="citizenship-panel">
             <input type="search" placeholder="Where are you from?" aria-label="Search a country">
         <ul>
-            <li><button type="button"><img src="https://flagicons.lipis.dev/flags/4x3/us.svg" alt=""><span>United States</span></button></li>
-            <li><button type="button"><img src="https://flagicons.lipis.dev/flags/4x3/gb.svg" alt=""><span>United Kingdom</span></button></li>
-
         </ul>
          </div>
     </details>
@@ -65,7 +63,7 @@
         </ul>
     </section>
 
-    <p class="viewing-as">Showing requirements for: <strong>choose your nationality (top right)</strong></p>
+    <p class="viewing-as">Showing requirements for <span id="viewing-nationality">choose your nationality (top right)</span></p>
 
     <nav class="requirement-buttons" aria-label="Requirements">
         <a href="#study">Study</a>
@@ -160,9 +158,9 @@
         <p>...</p>
 
         <h4>Official page</h4>
-        <p><a href="">Add the exact page link</a></p>
+        <p><a href="">link</a></p>
 
-        <p class="checked">Checked on: (date)</p>
+        <p class="checked">Checked on: </p>
     </section>
 
 
@@ -171,8 +169,10 @@
         <ul>
             <li><a href="">Official page</a></li>
         </ul>
-        <p>Last updated: (date). Sources: (official links).</p>
+        <p>Last updated: . Sources: .</p>
     </section>
 </main>
+<script src="data.js"></script>
+<script src="script.js"></script>
 </body>
 </html>
